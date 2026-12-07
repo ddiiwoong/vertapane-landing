@@ -6,12 +6,12 @@
     <meta name="theme-color" content="#102a43" />
     <meta
       name="description"
-      content="VertaPane은 페이지 구조를 유지하는 Chrome 번역 확장 프로그램입니다. Apple Translation, Bergamot, Amazon Bedrock 중 원하는 엔진을 선택하세요."
+      content="VertaPane은 페이지 구조를 유지하는 Chrome 번역 확장 프로그램입니다. Apple Translation, Bergamot, Amazon Bedrock, Claude Code, Codex CLI, Kiro CLI 중 원하는 엔진을 선택하세요."
     />
     <meta property="og:title" content="VertaPane — 읽던 흐름 그대로, 페이지를 내 언어로" />
     <meta
       property="og:description"
-      content="Apple Translation, Bergamot, Amazon Bedrock. 세 가지 번역 엔진과 기기 안 번역 옵션을 하나의 사이드 패널에서."
+      content="Apple Translation, Bergamot, Amazon Bedrock, and AI CLI engines. Local processing options and direct connections in one side panel."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ddiiwoong.github.io/vertapane-landing/" />
@@ -1698,13 +1698,13 @@
     <main id="main">
       <section class="hero shell" id="top">
         <div class="hero-copy">
-          <p class="eyebrow reveal" data-en="Three engines. One reading flow.">세 가지 엔진, 하나의 읽기 흐름</p>
+          <p class="eyebrow reveal" data-en="Six engines. One reading flow.">여섯 가지 엔진, 하나의 읽기 흐름</p>
           <h1 class="reveal reveal-delay-1">
             <span data-en="Keep your reading flow.">읽던 흐름 그대로,</span>
             <span data-en="Read in your language.">페이지를 내 언어로.</span>
           </h1>
-          <p class="hero-lead reveal reveal-delay-2" data-en="VertaPane translates selected text, visible content, or an entire page without breaking its layout. Choose Apple Translation on macOS, on-device Bergamot on macOS and Windows, or Amazon Bedrock with your own AWS account.">
-            VertaPane은 웹페이지의 레이아웃을 유지한 채 선택 문장·현재 화면·전체 페이지를 번역합니다. macOS에서는 Apple 번역, macOS·Windows에서는 기기 안 Bergamot, 모든 플랫폼에서는 Amazon Bedrock을 고를 수 있습니다.
+          <p class="hero-lead reveal reveal-delay-2" data-en="VertaPane translates selected text, visible content, or an entire page without breaking its layout. Choose Apple Translation or AI CLI engines on macOS, on-device Bergamot on macOS and Windows, or Amazon Bedrock with your own AWS account.">
+            VertaPane은 웹페이지의 레이아웃을 유지한 채 선택 문장·현재 화면·전체 페이지를 번역합니다. macOS에서는 Apple 번역과 AI CLI, macOS·Windows에서는 기기 안 Bergamot, 모든 플랫폼에서는 Amazon Bedrock을 고를 수 있습니다.
           </p>
           <div class="hero-actions reveal reveal-delay-2">
             <a
@@ -1849,8 +1849,8 @@
             </li>
           </ol>
 
-          <p class="mac-start-note" data-en="The helper is only for Apple Translation. Bergamot and Bedrock do not need it.">
-            헬퍼는 Apple 번역에만 필요합니다. Bergamot과 Bedrock은 헬퍼 없이 사용할 수 있습니다.
+          <p class="mac-start-note" data-en="The helper is required for Apple Translation and the AI CLI engines. Bergamot and Bedrock do not need it.">
+            헬퍼는 Apple 번역과 AI CLI 엔진에 필요합니다. Bergamot과 Bedrock은 헬퍼 없이 사용할 수 있습니다.
           </p>
         </div>
       </section>
@@ -1858,8 +1858,8 @@
       <section class="principles" aria-label="핵심 특징">
         <div class="shell principle-grid">
           <div class="principle">
-            <strong data-en="3 translation engines">3가지 번역 엔진</strong>
-            <span data-en="Apple, Bergamot, and Amazon Bedrock">Apple · Bergamot · Amazon Bedrock</span>
+            <strong data-en="6 translation engines">6가지 번역 엔진</strong>
+            <span data-en="Apple, Bergamot, Bedrock, and AI CLIs">Apple · Bergamot · Bedrock · AI CLI</span>
           </div>
           <div class="principle">
             <strong data-en="On-device options">기기 안 번역</strong>
@@ -1885,8 +1885,8 @@
               <span class="line" data-en="Your choice.">엔진은 직접 고르세요.</span>
             </h2>
           </div>
-          <p data-en="Use the default for your platform or choose another engine in settings. If an engine is not ready, VertaPane tells you how to prepare it instead of silently switching to Bedrock.">
-            플랫폼별 기본값을 그대로 쓰거나 설정에서 다른 엔진을 고를 수 있습니다. 엔진이 준비되지 않았다면 몰래 Bedrock으로 바꾸지 않고, 준비 방법을 알려 드립니다.
+          <p data-en="Use the default for your platform or choose another engine in settings. If an engine is not ready, VertaPane tells you how to prepare it instead of silently switching to Bedrock. AI CLI engines run through the macOS helper.">
+            플랫폼별 기본값을 그대로 쓰거나 설정에서 다른 엔진을 고를 수 있습니다. 엔진이 준비되지 않았다면 몰래 Bedrock으로 바꾸지 않고, 준비 방법을 알려 드립니다. AI CLI 엔진은 macOS 헬퍼가 설치된 CLI를 호출합니다.
           </p>
         </div>
 
@@ -1951,12 +1951,72 @@
               <li><b data-en="Data">데이터</b><span data-en="Direct to your selected AWS regions">선택한 AWS 리전으로 직접 전송</span></li>
             </ul>
           </article>
+
+          <article class="engine-card">
+            <span class="engine-number">04</span>
+            <div class="engine-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="4" width="18" height="16" rx="3" />
+                <path d="m7 9 3 3-3 3M12 15h5" />
+              </svg>
+            </div>
+            <p class="engine-tag" data-en="AI CLI · macOS">AI CLI · macOS</p>
+            <h3>Claude Code</h3>
+            <p class="engine-description" data-en="The macOS helper invokes Claude Code non-interactively. Text is sent to Anthropic's service under your account and data policy.">
+              macOS 헬퍼가 Claude Code를 비대화형으로 호출합니다. 번역 텍스트는 사용자의 계정과 데이터 정책에 따라 Anthropic 서비스로 전송됩니다.
+            </p>
+            <ul class="engine-facts">
+              <li><b data-en="Platform">플랫폼</b><span>macOS</span></li>
+              <li><b data-en="Requires">준비물</b><span data-en="Claude Code installed and signed in">Claude Code 설치·로그인</span></li>
+              <li><b data-en="Data">데이터</b><span data-en="Sent to Anthropic">Anthropic 서비스로 전송</span></li>
+            </ul>
+          </article>
+
+          <article class="engine-card">
+            <span class="engine-number">05</span>
+            <div class="engine-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="4" width="18" height="16" rx="3" />
+                <path d="m7 9 3 3-3 3M12 15h5" />
+              </svg>
+            </div>
+            <p class="engine-tag" data-en="AI CLI · macOS">AI CLI · macOS</p>
+            <h3>Codex CLI</h3>
+            <p class="engine-description" data-en="The macOS helper invokes Codex CLI with shell tools disabled and a read-only sandbox. Text is sent to OpenAI's service.">
+              macOS 헬퍼가 셸 도구를 끄고 읽기 전용 샌드박스에서 Codex CLI를 호출합니다. 번역 텍스트는 OpenAI 서비스로 전송됩니다.
+            </p>
+            <ul class="engine-facts">
+              <li><b data-en="Platform">플랫폼</b><span>macOS</span></li>
+              <li><b data-en="Requires">준비물</b><span data-en="Codex CLI installed and signed in">Codex CLI 설치·로그인</span></li>
+              <li><b data-en="Data">데이터</b><span data-en="Sent to OpenAI">OpenAI 서비스로 전송</span></li>
+            </ul>
+          </article>
+
+          <article class="engine-card">
+            <span class="engine-number">06</span>
+            <div class="engine-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="4" width="18" height="16" rx="3" />
+                <path d="m7 9 3 3-3 3M12 15h5" />
+              </svg>
+            </div>
+            <p class="engine-tag" data-en="AI CLI · macOS">AI CLI · macOS</p>
+            <h3>Kiro CLI</h3>
+            <p class="engine-description" data-en="The macOS helper invokes Kiro CLI without trusted tools. Text is sent to the Kiro service under your account and data policy.">
+              macOS 헬퍼가 도구 신뢰를 끈 상태로 Kiro CLI를 호출합니다. 번역 텍스트는 사용자의 계정과 데이터 정책에 따라 Kiro 서비스로 전송됩니다.
+            </p>
+            <ul class="engine-facts">
+              <li><b data-en="Platform">플랫폼</b><span>macOS</span></li>
+              <li><b data-en="Requires">준비물</b><span data-en="Kiro CLI installed and signed in">Kiro CLI 설치·로그인</span></li>
+              <li><b data-en="Data">데이터</b><span data-en="Sent to Kiro">Kiro 서비스로 전송</span></li>
+            </ul>
+          </article>
         </div>
 
         <div class="engine-note">
           <strong data-en="No surprise fallback">자동 전환 없음</strong>
-          <span data-en="macOS defaults to Apple Translation; Windows defaults to Bedrock. Local engines do not apply Bedrock’s translation style setting, and model comparison is available with Bedrock.">
-            macOS는 Apple 번역, Windows는 Bedrock이 기본값입니다. 로컬 엔진은 Bedrock 번역 스타일을 적용하지 않으며, 모델 비교는 Bedrock에서 사용할 수 있습니다.
+          <span data-en="macOS defaults to Apple Translation; Windows defaults to Bedrock. Local engines do not apply Bedrock’s translation style setting, and model comparison is available with Bedrock. AI CLI engines are subject to each CLI's account, pricing, and data policies.">
+            macOS는 Apple 번역, Windows는 Bedrock이 기본값입니다. 로컬 엔진은 Bedrock 번역 스타일을 적용하지 않으며, 모델 비교는 Bedrock에서 사용할 수 있습니다. AI CLI 엔진은 각 CLI의 계정·요금·데이터 처리 정책이 적용됩니다.
           </span>
         </div>
       </section>
@@ -2101,6 +2161,19 @@
                   </p>
                 </div>
               </div>
+              <div class="data-row">
+                <span class="data-engine">AI CLI</span>
+                <div>
+                  <div class="data-path">
+                    <span data-en="Browser">브라우저</span><i>→</i>
+                    <span data-en="macOS helper">macOS 헬퍼</span><i>→</i>
+                    <span>Claude · Codex · Kiro</span>
+                  </div>
+                  <p class="data-description" data-en="Text is sent to the selected CLI provider's service. Account, pricing, and data policies of Anthropic, OpenAI, or Kiro apply.">
+                    텍스트가 선택한 CLI 제공사 서비스로 전송됩니다. Anthropic, OpenAI, Kiro의 계정·요금·데이터 처리 정책이 적용됩니다.
+                  </p>
+                </div>
+              </div>
             </div>
             <div class="key-note">
               <b data-en="API key">API 키</b>
@@ -2183,8 +2256,8 @@
         </div>
       </div>
       <div class="shell footer-bottom">
-        <p data-en="Amazon Web Services, AWS, and Amazon Bedrock are trademarks of Amazon.com, Inc. or its affiliates. Apple and macOS are trademarks of Apple Inc. VertaPane is an independent extension and is not affiliated with, endorsed by, or sponsored by Amazon, Apple, or Mozilla.">
-          Amazon Web Services, AWS, Amazon Bedrock은 Amazon.com, Inc. 또는 그 계열사의 상표입니다. Apple과 macOS는 Apple Inc.의 상표입니다. VertaPane은 독립적인 확장 프로그램이며 Amazon, Apple, Mozilla와 제휴·보증·후원 관계가 없습니다.
+        <p data-en="Amazon Web Services, AWS, and Amazon Bedrock are trademarks of Amazon.com, Inc. or its affiliates. Apple and macOS are trademarks of Apple Inc. Claude is a trademark of Anthropic, Codex of OpenAI, and Kiro of its respective provider. VertaPane is an independent extension and is not affiliated with, endorsed by, or sponsored by Amazon, Apple, Mozilla, Anthropic, OpenAI, or Kiro.">
+          Amazon Web Services, AWS, Amazon Bedrock은 Amazon.com, Inc. 또는 그 계열사의 상표입니다. Apple과 macOS는 Apple Inc.의 상표입니다. Claude는 Anthropic, Codex는 OpenAI, Kiro는 해당 제공사의 상표입니다. VertaPane은 독립적인 확장 프로그램이며 Amazon, Apple, Mozilla, Anthropic, OpenAI, Kiro와 제휴·보증·후원 관계가 없습니다.
         </p>
         <span>© 2026 VertaPane</span>
       </div>
